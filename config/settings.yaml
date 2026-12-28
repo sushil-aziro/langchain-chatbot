@@ -1,0 +1,36 @@
+paths:
+  input_dir: data/docs
+  chroma_dir: data/chroma_db
+
+ingestion:
+  allowed_extensions:
+    - ".pdf"
+    - ".md"
+  max_file_size_mb: 25
+  chunk_size: 800
+  chunk_overlap: 120
+  batch_size: 64
+
+embeddings:
+  provider: fastembed
+  model_name: BAAI/bge-small-en-v1.5
+
+storage:
+  collection_name: langchain_chatbot_v1
+
+retrieval:
+  top_k: 4
+
+llm:
+  provider: gemini
+  model_name: gemini-helium
+  temperature: 0.0
+  timeout_seconds: 30
+
+logging:
+  level: INFO
+
+observability:
+  langsmith_tracing: false
+  langsmith_project: langchain-chatbot
+  langsmith_endpoint: https://api.smith.langchain.com

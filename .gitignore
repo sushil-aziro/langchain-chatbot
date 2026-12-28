@@ -1,0 +1,19 @@
+# Secrets & local environment
+.env
+
+# Local vector database persistence
+data/chroma_db/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
